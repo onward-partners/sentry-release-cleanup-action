@@ -15,7 +15,7 @@ inputs:
   token:
     required: true
     description: 'Auth token for Sentry (required scopes: project:read, project:releases)'
-  dryRun:
+  dry_run:
     required: false
     description: 'Dry run (no releases will be deleted)'
 

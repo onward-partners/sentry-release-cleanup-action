@@ -20,7 +20,7 @@ Amount of images to keep. Default: `3`
 
 **Required** Auth token for Sentry (required scopes: `project:read`, `project:releases`)
 
-### `dryRun`
+### `dry_run`
 
 If set to `true` no releases will be deleted, only counted. Default: `false`
 
@@ -32,11 +32,10 @@ jobs:
     runs-on: ubuntu-latest
     name: Cleanup Sentry releases
     steps:
-      - uses: onward-partners/sentry-release-cleanup-action@v1
+      - uses: onward-partners/sentry-release-cleanup-action@v2
         with:
           keep: 3
           organization: your-organization
           project: your-project
           token: ${{ secrets.SENTRY_AUTH_TOKEN }}
-
 ```
