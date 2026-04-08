@@ -1,6 +1,6 @@
 {
   "name": "@onward-partners/sentry-release-cleanup-action",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "This action cleans up old releases from Sentry",
   "scripts": {
     "bundle": "npm run format:write && npm run package",
